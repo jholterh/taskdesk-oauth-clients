@@ -1,0 +1,9 @@
+{
+  "client_id": "https://jholterh.github.io/taskdesk-oauth-clients/elevenlabs.json",
+  "client_name": "Taskdesk",
+  "client_uri": "https://github.com/jholterh/taskdesk-oauth-clients",
+  "redirect_uris": ["https://taskdesk.tailf3234d.ts.net/oauth/cb/jakob/elevenlabs", "http://localhost:53682/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
